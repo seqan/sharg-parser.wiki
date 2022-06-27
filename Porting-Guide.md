@@ -4,7 +4,7 @@ How to port your code from `seqan3::argument_parser` to the `sharg::parser`
 
 Go to the seqan3 submodules and update to current master (or release once seqan3 with sharg was released)
 
-```
+```bash
 cd app/dir/lib/seqan3 # path where the seqan3submodule lives
 git pull origin master
 git submodule update --init
