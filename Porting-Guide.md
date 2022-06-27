@@ -12,7 +12,7 @@ git submodule update --init
 
 Now you should be able to use the sharg parser. You can test if it worked by including a sharg header without using it.
 
-```
+```cpp
 // somehwere inside a hpp or cpp file
 #include <sharg/all.hpp>
 ```
@@ -41,13 +41,13 @@ Instead of multiple parameters, the `parser.add_[...]` calls will take a value a
 
 Before:
 
-```
+```cpp
 parser.add_option(val, 'i', "int", "some int");
 ```
 
 Now:
 
-```
+```cpp
 parser.add_option(val, sharg::config{.short_id = 'i', .long_id = "int", .description = "some int"});
 ```
 
@@ -55,7 +55,7 @@ here is a full config option for each `add_[...]()` call. You can adapt or delet
 
 1. `add_option`
 
-  ```
+  ```cpp
   my_parser.add_option(my_value,
                        sharg::config{.short_id = 'i',
                                      .long_id = "int",
@@ -68,7 +68,7 @@ here is a full config option for each `add_[...]()` call. You can adapt or delet
 
 2. `add_flag`
 
-  ```
+  ```cpp
   my_parser.add_flag(my_value,
                      sharg::config{.short_id = 'i',
                                    .long_id = "int",
@@ -79,7 +79,7 @@ here is a full config option for each `add_[...]()` call. You can adapt or delet
 
 3. `add_positional_option`
 
-  ```
+  ```cpp
   my_parser.add_positional_option(my_value,
                                   sharg::config{.description = "some description.",
                                                 .validator = sharg::arithmetic_validator{0,2}});
