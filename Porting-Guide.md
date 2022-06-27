@@ -7,7 +7,7 @@ Go to the seqan3 submodules and update to current master (or release once seqan3
 ```
 cd app/dir/lib/seqan3 # path where the seqan3submodule lives
 git pull origin master
-git remote update --init
+git submodule update --init
 ```
 
 Now you should be able to use the sharg parser. You can test if it worked by including a sharg header without using it.
