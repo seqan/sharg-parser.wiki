@@ -5,9 +5,9 @@ How to port your code from `seqan3::argument_parser` to the `sharg::parser`
 Go to the seqan3 submodules and update to current master (or release once seqan3 with sharg was released)
 
 ```
-cd app/dir/lib/seqan3 # path where the submodule lives
-git remote update
+cd app/dir/lib/seqan3 # path where the seqan3submodule lives
 git pull origin master
+git remote update --init
 ```
 
 Now you should be able to use the sharg parser. You can test if it worked by including a sharg header without using it.
@@ -34,7 +34,7 @@ The following classes have to be renamed:
 
 ### New `add_[...]` API
 
-This will be the most work. Sorry for that but we hope that it will be easier and more flecible in the future.
+This will be the most work. Sorry for that, but we hope that it will be easier and more flexible in the future.
 
 Instead of multiple parameters, the `parser.add_[...]` calls will take a value and a `sharg::config` object
 
