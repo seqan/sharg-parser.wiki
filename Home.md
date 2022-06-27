@@ -1,4 +1,4 @@
-Some use-full links for developers and users:
+Some useful links for developers and users:
 
 ### General
 
